@@ -1,0 +1,19 @@
+body { 
+    margin: 0;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Helvetica', sans-serif;
+    -webkit-user-select: none;
+    -webkit-app-region: drag; /* Make window draggable */
+}
+
+#clock {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    user-select: none;
+    -webkit-app-region: no-drag; /* Allow text selection */
+}
